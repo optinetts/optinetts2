@@ -1,73 +1,72 @@
-# Welcome to your Lovable project
+# Optinetts - High-Speed Fiber Internet
 
-## Project info
+Professional website for Optinetts fiber internet services with automatic GitHub Pages deployment.
 
-**URL**: https://lovable.dev/projects/4fa56af1-ca1a-4dcd-9de5-2004505e7eaf
+## 🚀 Features
 
-## How can I edit this code?
+- **Modern Design**: Clean, professional interface with video backgrounds
+- **Responsive**: Optimized for all devices and screen sizes
+- **Animations**: Smooth CSS animations and transitions
+- **Video Background**: Engaging hero section with video content
+- **Custom Domain**: Configured for optinetts.com
+- **Automatic Deployment**: GitHub Actions workflow for seamless updates
 
-There are several ways of editing your application.
+## 🛠️ Technologies
 
-**Use Lovable**
+- **React 18** + TypeScript for robust development
+- **Vite** for fast build tooling
+- **Tailwind CSS** for utility-first styling
+- **Shadcn/ui** for high-quality components
+- **Lucide Icons** for consistent iconography
+- **GitHub Pages** for reliable hosting
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/4fa56af1-ca1a-4dcd-9de5-2004505e7eaf) and start prompting.
+## 📦 Development
 
-Changes made via Lovable will be committed automatically to this repo.
+```bash
+# Install dependencies
+npm install
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-**Edit a file directly in GitHub**
+## 🌐 Deployment
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This project is configured for automatic deployment to GitHub Pages. Every push to the main branch triggers a new deployment.
 
-**Use GitHub Codespaces**
+### Live URLs:
+- **GitHub Pages**: https://optinetts.github.io/optinetts2
+- **Custom Domain**: https://optinetts.com (after DNS setup)
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### DNS Configuration:
+Add these A records to your domain provider:
+- `185.199.108.153`
+- `185.199.109.153`
+- `185.199.110.153`
+- `185.199.111.153`
 
-## What technologies are used for this project?
+Add CNAME record: `www.optinetts.com` → `optinetts.github.io`
 
-This project is built with:
+## 📁 Project Structure
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```
+src/
+├── components/       # Reusable UI components
+├── pages/           # Page components
+├── assets/          # Images, videos, and static files
+├── hooks/           # Custom React hooks
+└── lib/             # Utility functions
+```
 
-## How can I deploy this project?
+## 🎯 Company Branding
 
-Simply open [Lovable](https://lovable.dev/projects/4fa56af1-ca1a-4dcd-9de5-2004505e7eaf) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- **Company**: Optinetts
+- **Focus**: High-speed fiber internet services
+- **Design**: Modern, tech-forward aesthetic
+- **Colors**: Blue gradient theme with professional styling
