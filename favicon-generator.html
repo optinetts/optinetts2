@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Optinetts Favicon Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #000;
+            color: white;
+        }
+        .favicon-preview {
+            display: inline-block;
+            margin: 10px;
+            text-align: center;
+        }
+        canvas {
+            border: 1px solid #333;
+            margin: 5px;
+            background: white;
+        }
+        button {
+            background: linear-gradient(135deg, #8B5CF6, #3B82F6, #06B6D4);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .instructions {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 Optinetts Favicon Generator</h1>
+    
+    <div class="instructions">
+        <h3>📋 Instructions:</h3>
+        <ol>
+            <li>Click the "Generate All Favicons" button below</li>
+            <li>Right-click each canvas and "Save image as..."</li>
+            <li>Save with the exact names shown below each canvas</li>
+            <li>Replace the files in your /public folder</li>
+        </ol>
+    </div>
+
+    <button onclick="generateAllFavicons()">🚀 Generate All Favicons</button>
+    
+    <div id="favicons"></div>
+
+    <script>
+        function drawFavicon(canvas, size) {
+            const ctx = canvas.getContext('2d');
+            canvas.width = size;
+            canvas.height = size;
+            
+            // Create gradient background
+            const gradient = ctx.createLinearGradient(0, 0, size, size);
+            gradient.addColorStop(0, '#8B5CF6');
+            gradient.addColorStop(0.5, '#3B82F6');
+            gradient.addColorStop(1, '#06B6D4');
+            
+            // Background with rounded corners
+            ctx.fillStyle = gradient;
+            ctx.beginPath();
+            ctx.roundRect(0, 0, size, size, size * 0.1875);
+            ctx.fill();
+            
+            // Center circle (O)
+            ctx.strokeStyle = 'white';
+            ctx.lineWidth = size * 0.078;
+            ctx.beginPath();
+            ctx.arc(size/2, size/2, size * 0.3125, 0, 2 * Math.PI);
+            ctx.stroke();
+            
+            // Inner circle
+            ctx.fillStyle = 'white';
+            ctx.beginPath();
+            ctx.arc(size/2, size/2, size * 0.125, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Signal waves
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.7)';
+            ctx.lineWidth = size * 0.047;
+            
+            // Top wave
+            ctx.beginPath();
+            ctx.moveTo(size * 0.25, size * 0.375);
+            ctx.quadraticCurveTo(size * 0.375, size * 0.25, size * 0.5, size * 0.375);
+            ctx.quadraticCurveTo(size * 0.625, size * 0.25, size * 0.75, size * 0.375);
+            ctx.stroke();
+            
+            // Bottom wave
+            ctx.beginPath();
+            ctx.moveTo(size * 0.25, size * 0.625);
+            ctx.quadraticCurveTo(size * 0.375, size * 0.75, size * 0.5, size * 0.625);
+            ctx.quadraticCurveTo(size * 0.625, size * 0.75, size * 0.75, size * 0.625);
+            ctx.stroke();
+        }
+
+        function generateAllFavicons() {
+            const sizes = [
+                {size: 16, name: 'favicon-16x16.png'},
+                {size: 32, name: 'favicon-32x32.png'},
+                {size: 180, name: 'apple-touch-icon.png'},
+                {size: 512, name: 'optinetts-icon-512.png'}
+            ];
+            
+            const container = document.getElementById('favicons');
+            container.innerHTML = '';
+            
+            sizes.forEach(({size, name}) => {
+                const div = document.createElement('div');
+                div.className = 'favicon-preview';
+                
+                const canvas = document.createElement('canvas');
+                drawFavicon(canvas, size);
+                
+                const label = document.createElement('div');
+                label.textContent = name;
+                
+                div.appendChild(canvas);
+                div.appendChild(label);
+                container.appendChild(div);
+            });
+        }
+
+        // Auto-generate on load
+        window.onload = generateAllFavicons;
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="url(#grad1)"/>
+  
+  <!-- Stylized "O" for Optinetts -->
+  <circle cx="16" cy="16" r="10" stroke="white" stroke-width="2.5" fill="none"/>
+  <circle cx="16" cy="16" r="4" fill="white"/>
+  
+  <!-- Signal waves effect -->
+  <path d="M8 12 Q12 8 16 12 Q20 8 24 12" stroke="white" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M8 20 Q12 24 16 20 Q20 24 24 20" stroke="white" stroke-width="1.5" fill="none" opacity="0.7"/>
+</svg>
